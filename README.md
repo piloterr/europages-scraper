@@ -342,7 +342,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].company_id` | string |  |
 | `results[].description` | string |  |
 | `results[].delivery_area` | string |  |
-| `results[].founding_year` | object |  |
+| `results[].founding_year` | null |  |
 | `results[].supplier_types` | string[] |  |
 | `pagination` | object |  |
 | `pagination.next` | string |  |
