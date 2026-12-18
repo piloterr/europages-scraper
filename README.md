@@ -8,15 +8,15 @@
 
 The **Piloterr Europages Scraper API** lets you extract public data from Europages as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Europages Company API** — Europages company profile with address, supplier type and the products listed on the page (100 credits).
-- **Europages Search API** — Search Europages suppliers by keyword or category URL.
+- **Europages Company API** — Europages company API: supplier profile by URL or slug with address, supplier types, delivery area, description, website, categories and products.
+- **Europages Search API** — Search Europages suppliers by keyword or category URL on a chosen country site.
 
 Use it for lead generation, CRM enrichment, market mapping, investment research or job market analytics.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Europages Company API](#europages-company-api) | `/v2/europages/company` | 100 | Europages company profile with address, supplier type and the products listed on the page (100 credits). |
-| [Europages Search API](#europages-search-api) | `/v2/europages/search` | 100 | Search Europages suppliers by keyword or category URL. Returns company cards and pagination (100 credits). |
+| [Europages Company API](#europages-company-api) | `/v2/europages/company` | 100 | Europages company API |
+| [Europages Search API](#europages-search-api) | `/v2/europages/search` | 100 | Search Europages suppliers by keyword or category URL on a chosen country site. Returns company cards, 30 per page, with pagination. |
 
 ## Table of contents
 
@@ -47,7 +47,7 @@ pip install requests        # Python
 
 ## Europages Company API
 
-Europages company profile with address, supplier type and the products listed on the page (100 credits).
+Europages company API: supplier profile by URL or slug with address, supplier types, delivery area, description, website, categories and products.
 
 `GET | POST https://api.piloterr.com/v2/europages/company` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -210,7 +210,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Europages Search API
 
-Search Europages suppliers by keyword or category URL. Returns company cards and pagination (100 credits).
+Search Europages suppliers by keyword or category URL on a chosen country site. Returns company cards, 30 per page, with pagination.
 
 `GET | POST https://api.piloterr.com/v2/europages/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
